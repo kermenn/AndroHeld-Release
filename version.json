@@ -1,8 +1,8 @@
 {
-  "versionCode": 85,
-  "versionName": "5.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-  "sha256": "7190ef1526df24f6260c08e4e58a5244462aa092659db28c8e0f218d3b65db6a",
-  "releaseNotes": "1. Integrasi Microsoft Power Automate OTP: Pengiriman kode verifikasi 6-digit aktivasi akun M365 (@trakindo.co.id) via flow resmi Power Automate tanpa batasan rate limit.\n2. Validasi Kode OTP Mandiri: Pengecekan kode verifikasi secara cepat dengan batas kedaluwarsa 10 menit.\n3. Mobile Device Management (MDM) & Remote Lock: Pengawasan inventaris perangkat aktif dan kendali saklar penguncian jarak jauh dari KermenX Desktop Suite.\n4. Proteksi Anti-Clock Tampering & Graceful Expiration: Sistem deteksi otomatis manipulasi jam perangkat serta penguncian formal ramah antivirus saat masa lisensi berakhir.",
-  "date": "2026-11-17"
+    "versionName":  "5.6.0",
+    "sha256":  "1a5eb44eb255590968a7fed030d01c93d4ea3ab7c9ec51f948ea629b8ae87fa0",
+    "versionCode":  86,
+    "date":  "2026-12-06",
+    "releaseNotes":  "1. Sistem Otoritas Admin vs User (Cloud Supabase): Pembatasan akses menu Inventory Report, Borrowing Parts, serta pengaturan URL \u0026 Cache di Global Settings.\\n2. Quick Scan \u0026 Part Hub: Gerbang scan barcode \u0026 pencarian lintas modul (Cek Rak, Spec OSS/CAT, Peminjaman, Salin ke SAP) dengan riwayat 5 scan terakhir.\\n3. Live Operational Badges di Home: Status cache stok \u0026 jumlah peminjaman overdue real-time.\\n4. Hardening Keamanan \u0026 Refactor: Validasi SHA-256 signature resmi, anti brute-force OTP, allowBackup=false, pemisahan komponen Roster/Inventory/WIP, serta pemulihan UTF-8.",
+    "apkUrl":  "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk"
 }
