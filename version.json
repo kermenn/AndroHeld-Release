@@ -1,8 +1,8 @@
 {
-    "versionName":  "5.6.0",
-    "sha256":  "1a5eb44eb255590968a7fed030d01c93d4ea3ab7c9ec51f948ea629b8ae87fa0",
-    "versionCode":  86,
+    "versionName":  "5.6.1",
+    "sha256":  "8b674a65cf08ef23cec8b960a6a8db5712d817d8ff7448274ad10bb0288cfd5a",
+    "versionCode":  87,
     "date":  "2026-12-06",
-    "releaseNotes":  "1. Sistem Otoritas Admin vs User (Cloud Supabase): Pembatasan akses menu Inventory Report, Borrowing Parts, serta pengaturan URL \u0026 Cache di Global Settings.\\n2. Quick Scan \u0026 Part Hub: Gerbang scan barcode \u0026 pencarian lintas modul (Cek Rak, Spec OSS/CAT, Peminjaman, Salin ke SAP) dengan riwayat 5 scan terakhir.\\n3. Live Operational Badges di Home: Status cache stok \u0026 jumlah peminjaman overdue real-time.\\n4. Hardening Keamanan \u0026 Refactor: Validasi SHA-256 signature resmi, anti brute-force OTP, allowBackup=false, pemisahan komponen Roster/Inventory/WIP, serta pemulihan UTF-8.",
+    "releaseNotes":  "1. Sinkronisasi Versi Otomatis ke KermenX MDM: Heartbeat kini mengirim app_version, android_version, dan device_model setiap kali aplikasi dibuka.\\n2. Remote Broadcast Banner \u0026 Endpoint Config: Pengumuman operasional di HomeScreen dan override URL endpoint terpusat dari KermenX.\\n3. Remote Maintenance Commands: Dukungan perintah Force Resync \u0026 Force Re-Auth OTP M365 dari KermenX serta kontrol akses menu granular.",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk"
 }
