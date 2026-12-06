@@ -1,8 +1,8 @@
 {
-    "versionName":  "5.6.1",
-    "sha256":  "8b674a65cf08ef23cec8b960a6a8db5712d817d8ff7448274ad10bb0288cfd5a",
-    "versionCode":  87,
+    "versionName":  "5.6.2",
+    "sha256":  "2ff127e15d10c665f5af3fa885eff2dba15d529ee6829ba461bbabb834167543",
+    "versionCode":  88,
     "date":  "2026-12-06",
-    "releaseNotes":  "1. Sinkronisasi Versi Otomatis ke KermenX MDM: Heartbeat kini mengirim app_version, android_version, dan device_model setiap kali aplikasi dibuka.\\n2. Remote Broadcast Banner \u0026 Endpoint Config: Pengumuman operasional di HomeScreen dan override URL endpoint terpusat dari KermenX.\\n3. Remote Maintenance Commands: Dukungan perintah Force Resync \u0026 Force Re-Auth OTP M365 dari KermenX serta kontrol akses menu granular.",
+    "releaseNotes":  "1. Proteksi Email Perusahaan (@trakindo.co.id): Registrasi awal \u0026 OTP kini wajib menggunakan email resmi kantor @trakindo.co.id (memblokir domain publik seperti @gmail.com).\\n2. Searchable Plant Picker Resmi (plant_tu.db): Pilihan Site/Plant saat registrasi kini terhubung ke database offline plant_tu.db (199 plant aktif Trakindo Utama) sehingga tidak bisa diisi sembarangan.",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk"
 }
