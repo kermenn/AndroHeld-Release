@@ -1,8 +1,8 @@
 {
-    "versionName":  "5.7.0",
-    "sha256":  "c6f81bdd234fcd58e7909331b1a4d7f27685b99318fc4023daf6e8cebfe79349",
-    "versionCode":  89,
-    "date":  "2026-12-07",
-    "releaseNotes":  "1. Status Super Admin \u0026 AndroHeld Mobile MDM Control Center: Kelola perangkat lapangan (Ubah Role SUPER_ADMIN/ADMIN/USER, Lock/Unlock, +30 Hari, Force Sync, Force Re-Auth, Hapus, \u0026 Broadcast Banner) langsung dari HP.\\n2. Pengamanan Lapis Server (Supabase RLS, Trigger \u0026 SECURITY DEFINER RPC): Mencegah perubahan role/lisensi dari client tidak sah serta memblokir self-lockout.",
-    "apkUrl":  "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk"
+    "versionCode":  90,
+    "versionName":  "5.7.1",
+    "apkUrl":  "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
+    "sha256":  "c482dd9aa4e085ac00606b983c848f725131e1b00a0e944861fc4bf196c62c75",
+    "releaseNotes":  "AndroHeld MDM Admin Center: Interactive Cyber-Slate Bento Dashboard (KPI Progress Bars, Fleet Compliance Donut Ring, Site \u0026 Authority Distribution, License Days Progress Bar) \u0026 3-Tier Role Security (SUPER_ADMIN, ADMIN, USER).",
+    "date":  "2026-12-07"
 }
