@@ -1,8 +1,8 @@
 {
-    "versionName":  "5.6.2",
-    "sha256":  "2ff127e15d10c665f5af3fa885eff2dba15d529ee6829ba461bbabb834167543",
-    "versionCode":  88,
-    "date":  "2026-12-06",
-    "releaseNotes":  "1. Proteksi Email Perusahaan (@trakindo.co.id): Registrasi awal \u0026 OTP kini wajib menggunakan email resmi kantor @trakindo.co.id (memblokir domain publik seperti @gmail.com).\\n2. Searchable Plant Picker Resmi (plant_tu.db): Pilihan Site/Plant saat registrasi kini terhubung ke database offline plant_tu.db (199 plant aktif Trakindo Utama) sehingga tidak bisa diisi sembarangan.",
+    "versionName":  "5.7.0",
+    "sha256":  "c6f81bdd234fcd58e7909331b1a4d7f27685b99318fc4023daf6e8cebfe79349",
+    "versionCode":  89,
+    "date":  "2026-12-07",
+    "releaseNotes":  "1. Status Super Admin \u0026 AndroHeld Mobile MDM Control Center: Kelola perangkat lapangan (Ubah Role SUPER_ADMIN/ADMIN/USER, Lock/Unlock, +30 Hari, Force Sync, Force Re-Auth, Hapus, \u0026 Broadcast Banner) langsung dari HP.\\n2. Pengamanan Lapis Server (Supabase RLS, Trigger \u0026 SECURITY DEFINER RPC): Mencegah perubahan role/lisensi dari client tidak sah serta memblokir self-lockout.",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk"
 }
