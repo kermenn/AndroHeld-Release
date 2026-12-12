@@ -1,8 +1,8 @@
 {
-    "versionCode":  90,
-    "versionName":  "5.7.1",
+    "versionCode":  91,
+    "versionName":  "5.7.2",
     "apkUrl":  "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256":  "c482dd9aa4e085ac00606b983c848f725131e1b00a0e944861fc4bf196c62c75",
-    "releaseNotes":  "AndroHeld MDM Admin Center: Interactive Cyber-Slate Bento Dashboard (KPI Progress Bars, Fleet Compliance Donut Ring, Site \u0026 Authority Distribution, License Days Progress Bar) \u0026 3-Tier Role Security (SUPER_ADMIN, ADMIN, USER).",
-    "date":  "2026-12-07"
+    "sha256":  "47084e2246528856fbce716386a2ee0ffa2a8247759c3d1a4e42d43062742e03",
+    "releaseNotes":  "Security Hardening: Seluruh write Roster Schedule kini melalui RPC Supabase terproteksi Admin/Super Admin (mencegah modifikasi ilegal via REST API).",
+    "date":  "2026-12-12"
 }
