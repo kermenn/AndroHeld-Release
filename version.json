@@ -1,8 +1,8 @@
 {
-    "versionCode":  91,
-    "versionName":  "5.7.2",
-    "apkUrl":  "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256":  "47084e2246528856fbce716386a2ee0ffa2a8247759c3d1a4e42d43062742e03",
-    "releaseNotes":  "Security Hardening: Seluruh write Roster Schedule kini melalui RPC Supabase terproteksi Admin/Super Admin (mencegah modifikasi ilegal via REST API).",
-    "date":  "2026-12-12"
+    "versionCode": 92,
+    "versionName": "5.8.0",
+    "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
+    "sha256": "d2c12b7553d7150351e09c4171e96cce566f4c558224b2f7c67735c1b20d1914",
+    "releaseNotes": "Security Threat Monitor: Deteksi otomatis Signature Tamper, Clock Tamper, dan PIN Brute-Force ke Supabase, serta tab Security Monitor di MDM Super Admin.",
+    "date": "2026-12-12"
 }
