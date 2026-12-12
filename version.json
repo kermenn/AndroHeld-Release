@@ -1,8 +1,8 @@
 {
-    "versionCode": 92,
-    "versionName": "5.8.0",
+    "versionCode": 93,
+    "versionName": "5.8.1",
     "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256": "d2c12b7553d7150351e09c4171e96cce566f4c558224b2f7c67735c1b20d1914",
-    "releaseNotes": "Security Threat Monitor: Deteksi otomatis Signature Tamper, Clock Tamper, dan PIN Brute-Force ke Supabase, serta tab Security Monitor di MDM Super Admin.",
+    "sha256": "103b2b4b856a6ac90167ff39023ec30e4b83f02719548fc880f2d3f0cd3909bd",
+    "releaseNotes": "Supabase Transaction Database + Super Admin Database Control: Dual-write & load Main Tools, WIP In/Out, dan QC Hose langsung dari Supabase, plus tab DATABASE (Edit & Delete) di MDM Super Admin.",
     "date": "2026-12-12"
 }
