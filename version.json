@@ -1,8 +1,8 @@
 {
-    "versionCode": 93,
-    "versionName": "5.8.1",
+    "versionCode": 94,
+    "versionName": "5.8.2",
     "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256": "103b2b4b856a6ac90167ff39023ec30e4b83f02719548fc880f2d3f0cd3909bd",
-    "releaseNotes": "Supabase Transaction Database + Super Admin Database Control: Dual-write & load Main Tools, WIP In/Out, dan QC Hose langsung dari Supabase, plus tab DATABASE (Edit & Delete) di MDM Super Admin.",
-    "date": "2026-12-12"
+    "sha256": "556fd37c983cf1ab057fc66764ae22453707d196585578ba77a7313dac0a3791",
+    "releaseNotes": "Route & Stock LX02 Cloud + Audit PID Supabase, persentase kapasitas DB di MDM, dan fitur Catatan/Remarks per point jadwal Roster.",
+    "date": "2026-12-13"
 }
