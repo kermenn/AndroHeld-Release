@@ -1,8 +1,8 @@
 {
-    "versionCode": 95,
-    "versionName": "5.8.3",
+    "versionCode": 96,
+    "versionName": "5.8.4",
     "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256": "0e52224eb437e79097822870e0408bdd313f1f8397f8c7d1330364ed72a55b6c",
-    "releaseNotes": "Rombak Stock Opname (Compact Table + Bottom Sheet + Deskripsi PN + Part Temuan + Trigger Qty otomatis), Send Report Supabase-only format PID, dan login Sidik Jari (Biometric) di Lock Screen.",
+    "sha256": "f1688da8a04329aaa73b5a211e86f63066ba627ccb04508b6c0552918fc2194a",
+    "releaseNotes": "Perbaikan icon AndroHeld (anti-zoom), konfirmasi Back di Home tanpa re-trigger sidik jari, filter user PID (allowed_emails), tombol + Temuan & Clear All Data merah, deskripsi kuning bold, serta default Qty 0 di Bottom Sheet.",
     "date": "2026-12-13"
 }
