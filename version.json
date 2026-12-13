@@ -1,8 +1,8 @@
 {
-    "versionCode": 94,
-    "versionName": "5.8.2",
+    "versionCode": 95,
+    "versionName": "5.8.3",
     "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256": "556fd37c983cf1ab057fc66764ae22453707d196585578ba77a7313dac0a3791",
-    "releaseNotes": "Route & Stock LX02 Cloud + Audit PID Supabase, persentase kapasitas DB di MDM, dan fitur Catatan/Remarks per point jadwal Roster.",
+    "sha256": "0e52224eb437e79097822870e0408bdd313f1f8397f8c7d1330364ed72a55b6c",
+    "releaseNotes": "Rombak Stock Opname (Compact Table + Bottom Sheet + Deskripsi PN + Part Temuan + Trigger Qty otomatis), Send Report Supabase-only format PID, dan login Sidik Jari (Biometric) di Lock Screen.",
     "date": "2026-12-13"
 }
