@@ -1,8 +1,8 @@
 {
-    "versionCode": 97,
-    "versionName": "5.8.5",
+    "versionCode": 98,
+    "versionName": "5.8.6",
     "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256": "71950a13810bfb44ccc5c717d49ce8d77afd49602d16035f1698da0d4347175f",
-    "releaseNotes": "Perbaikan error kamera dan import galeri (Can only use lower 16 bits for requestCode) dengan upgrade androidx.fragment:fragment-ktx 1.8.5.",
+    "sha256": "124f2c25af6fedf716b8895773eee6f83efa94bf266c11f1a7e341d22422b347",
+    "releaseNotes": "Pratinjau foto evidence langsung di dalam aplikasi (Main Tools, WIP Tools, QC Hose) serta pengamanan header x-device-id anti-scraping backend.",
     "date": "2026-12-14"
 }
