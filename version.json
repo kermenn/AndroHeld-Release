@@ -1,8 +1,8 @@
 {
-    "versionCode": 96,
-    "versionName": "5.8.4",
+    "versionCode": 97,
+    "versionName": "5.8.5",
     "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256": "f1688da8a04329aaa73b5a211e86f63066ba627ccb04508b6c0552918fc2194a",
-    "releaseNotes": "Perbaikan icon AndroHeld (anti-zoom), konfirmasi Back di Home tanpa re-trigger sidik jari, filter user PID (allowed_emails), tombol + Temuan & Clear All Data merah, deskripsi kuning bold, serta default Qty 0 di Bottom Sheet.",
-    "date": "2026-12-13"
+    "sha256": "71950a13810bfb44ccc5c717d49ce8d77afd49602d16035f1698da0d4347175f",
+    "releaseNotes": "Perbaikan error kamera dan import galeri (Can only use lower 16 bits for requestCode) dengan upgrade androidx.fragment:fragment-ktx 1.8.5.",
+    "date": "2026-12-14"
 }
