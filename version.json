@@ -1,8 +1,8 @@
 {
-    "versionCode": 99,
-    "versionName": "5.8.7",
+    "versionCode": 100,
+    "versionName": "5.8.8",
     "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256": "fe4db7b15e0e7a0b9ab39f8e23b307db4c001c4ecbf5c043f99ecef33dd7da96",
-    "releaseNotes": "Perbaikan pratinjau foto evidence untuk semua baris Main Tools (termasuk 1 foto), hapus tombol Settings Main Tools, dan putus total fallback CSV (100% Supabase).",
-    "date": "2026-12-14"
+    "sha256": "9810c76c5da18fc4efd96b4a24b9e1f7b5ff3fbbd3f60f58efbf913e5f7b593a",
+    "releaseNotes": "Tab AST 2026 Reference (Compact Table + Edit Admin), tema Biru Cyber Stock Opname, MDM Compact Table & Bottom Sheet + Fleet Version dinamis, Roster Schedule tanpa PIN (role-based) & filter catatan murni, serta pembersihan Settings CSV.",
+    "date": "2026-12-15"
 }
