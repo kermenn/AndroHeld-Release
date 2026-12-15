@@ -1,8 +1,8 @@
 {
-    "versionCode": 100,
-    "versionName": "5.8.8",
+    "versionCode": 101,
+    "versionName": "5.8.9",
     "apkUrl": "https://raw.githubusercontent.com/kermenn/AndroHeld-Release/main/app-release.apk",
-    "sha256": "9810c76c5da18fc4efd96b4a24b9e1f7b5ff3fbbd3f60f58efbf913e5f7b593a",
-    "releaseNotes": "Tab AST 2026 Reference (Compact Table + Edit Admin), tema Biru Cyber Stock Opname, MDM Compact Table & Bottom Sheet + Fleet Version dinamis, Roster Schedule tanpa PIN (role-based) & filter catatan murni, serta pembersihan Settings CSV.",
+    "sha256": "b06a39f82abc7dcea2a0c452cbf853be2ca3640107ed2689cf1ac28a8a14a5cf",
+    "releaseNotes": "PIN Pribadi 4-Digit per user saat registrasi M365 dan tombol Lupa PIN (Reset via OTP Email M365).",
     "date": "2026-12-15"
 }
